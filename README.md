@@ -27,13 +27,13 @@ Le worker démarre immédiatement avec l'application. L'API peut donc répondre 
 
 Après installation, ouvrir deux terminaux, chacun dans la racine du projet et avec l'environnement virtuel activé.
 
-**Terminal A — cibles HTTP locales**
+**Terminal A - cibles HTTP locales**
 
 ```bash
 python scripts/demo_server.py
 ```
 
-**Terminal B — service de monitoring**
+**Terminal B - service de monitoring**
 
 ```bash
 MONITOR_CONFIG=config.demo.json python -m uvicorn monitor.api:create_app --factory --host 127.0.0.1 --port 8000
