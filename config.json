@@ -1,0 +1,7 @@
+{
+  "urls": ["https://example.com", "https://www.iana.org/"],
+  "interval_seconds": 60,
+  "timeout_seconds": 5,
+  "max_concurrency": 5,
+  "database_path": "data/checks.sqlite3"
+}

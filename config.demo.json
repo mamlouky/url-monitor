@@ -1,0 +1,11 @@
+{
+  "urls": [
+    "http://127.0.0.1:9000/ok",
+    "http://127.0.0.1:9000/unavailable",
+    "http://127.0.0.1:9000/slow"
+  ],
+  "interval_seconds": 5,
+  "timeout_seconds": 1,
+  "max_concurrency": 3,
+  "database_path": "data/demo.sqlite3"
+}
